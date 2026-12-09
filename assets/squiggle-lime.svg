@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+  <path
+    d="M -20 68 C 28 18, 72 96, 114 52 C 154 10, 116 -18, 178 -14"
+    stroke="#BDFB6E"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M -18 148 C 34 114, 52 172, 108 134 C 156 102, 148 44, 206 32 C 244 24, 260 -4, 294 -12"
+    stroke="#BDFB6E"
+    stroke-width="14"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M -14 236 C 48 210, 74 264, 134 218 C 190 176, 168 118, 232 98 C 288 80, 298 22, 348 8"
+    stroke="#BDFB6E"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M 18 320 C 78 296, 108 332, 162 282 C 204 242, 208 190, 266 168"
+    stroke="#BDFB6E"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    opacity="0.85"
+  />
+</svg>

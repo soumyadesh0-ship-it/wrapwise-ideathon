@@ -1,0 +1,28 @@
+{
+  "stats": [
+    {
+      "value": "84%",
+      "label": "Waste workers who find sanitary waste mixed into regular garbage",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "value": "0%",
+      "label": "Sanitary waste segregated in Delhi (reported in problem discovery)",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "value": "TBD",
+      "label": "Annual sanitary waste volume in India",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "value": "TBD",
+      "label": "Target serviceable market",
+      "source": "",
+      "sourceUrl": ""
+    }
+  ]
+}

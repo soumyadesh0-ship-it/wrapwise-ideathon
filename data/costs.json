@@ -1,0 +1,76 @@
+{
+  "currency": "INR",
+  "scaleTable": {
+    "title": "Product and packaging at scale",
+    "volumes": [1000, 5000, 10000],
+    "rows": [
+      {
+        "item": "Enclosure parts (PLA / PETG)",
+        "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+        "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+      },
+      {
+        "item": "Battery, charging board & wiring",
+        "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+        "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+      },
+      {
+        "item": "Heater element, switch & springs",
+        "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+        "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+      },
+      {
+        "item": "Compostable starch-based bags",
+        "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+        "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+      },
+      {
+        "item": "Packaging",
+        "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+        "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+      }
+    ],
+    "summaryTotal": {
+      "label": "Total estimated cost",
+      "units": { "1000": "TBD", "5000": "TBD", "10000": "TBD" },
+      "totals": { "1000": "TBD", "5000": "TBD", "10000": "TBD" }
+    }
+  },
+  "samplingTable": {
+    "title": "Sampling",
+    "rows": [
+      {
+        "item": "3D print filament (PLA & PETG)",
+        "quantity": "TBD",
+        "unitCost": "TBD",
+        "total": "TBD",
+        "purpose": "Prototype enclosure iterations (144 × 162 mm build plate)"
+      },
+      {
+        "item": "Battery, board, heater, switch & springs",
+        "quantity": "TBD",
+        "unitCost": "TBD",
+        "total": "TBD",
+        "purpose": "Functional heat-sealer electronics and press mechanism"
+      },
+      {
+        "item": "Compostable starch-based bag film",
+        "quantity": "TBD",
+        "unitCost": "TBD",
+        "total": "TBD",
+        "purpose": "Bag dispenser fit and heat-seal testing"
+      },
+      {
+        "item": "Sample packaging & print collateral",
+        "quantity": "TBD",
+        "unitCost": "TBD",
+        "total": "TBD",
+        "purpose": "Mockups for peer feedback and Ideathon pitch"
+      }
+    ],
+    "summaryTotal": {
+      "label": "Total sampling spend",
+      "total": "TBD"
+    }
+  }
+}

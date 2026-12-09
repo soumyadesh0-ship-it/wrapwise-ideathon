@@ -1,0 +1,79 @@
+{
+  "tabs": [
+    {
+      "id": "product",
+      "label": "Product",
+      "folder": "assets/gallery/product",
+      "items": [
+        {
+          "image": "assets/gallery/product/product-1.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise stapler-shaped dispenser placeholder"
+        },
+        {
+          "image": "assets/gallery/product/product-2.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise heat-sealer profile placeholder"
+        },
+        {
+          "image": "assets/gallery/product/product-3.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise internal parts layout placeholder"
+        }
+      ]
+    },
+    {
+      "id": "packaging",
+      "label": "Product with packaging",
+      "folder": "assets/gallery/packaging",
+      "items": [
+        {
+          "image": "assets/gallery/packaging/packaging-1.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise outer packaging placeholder"
+        },
+        {
+          "image": "assets/gallery/packaging/packaging-2.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise dispenser and bag box placeholder"
+        },
+        {
+          "image": "assets/gallery/packaging/packaging-3.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise compostable roll refill placeholder"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "label": "Marketing",
+      "folder": "assets/gallery/marketing",
+      "items": [
+        {
+          "image": "assets/gallery/marketing/marketing-1.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise campaign poster placeholder"
+        },
+        {
+          "image": "assets/gallery/marketing/marketing-2.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise everyday carry placeholder"
+        },
+        {
+          "image": "assets/gallery/marketing/marketing-3.jpg",
+          "webp": "",
+          "caption": "TBD",
+          "alt": "wrapwise ideathon showcase placeholder"
+        }
+      ]
+    }
+  ]
+}

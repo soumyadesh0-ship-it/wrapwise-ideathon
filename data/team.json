@@ -1,0 +1,28 @@
+{
+  "members": [
+    {
+      "name": "TBD",
+      "role": "TBD",
+      "photo": "assets/team/member-1.jpg",
+      "webp": ""
+    },
+    {
+      "name": "TBD",
+      "role": "TBD",
+      "photo": "assets/team/member-2.jpg",
+      "webp": ""
+    },
+    {
+      "name": "TBD",
+      "role": "TBD",
+      "photo": "assets/team/member-3.jpg",
+      "webp": ""
+    },
+    {
+      "name": "TBD",
+      "role": "TBD",
+      "photo": "assets/team/member-4.jpg",
+      "webp": ""
+    }
+  ]
+}

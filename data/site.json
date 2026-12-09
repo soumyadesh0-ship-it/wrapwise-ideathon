@@ -1,0 +1,45 @@
+{
+  "brand": "wrapwise",
+  "hero": {
+    "headline": "Our making journey",
+    "meta": "SBI Youth Ideathon 2026 · Team Crimson · PCCOE, Pune",
+    "scrollCue": "Scroll to explore"
+  },
+  "sections": {
+    "journey": {
+      "eyebrow": "Who it's for",
+      "title": "Five moments from panic to peace of mind",
+      "subtitle": "Designed for real moments away from a bin — discreet, pocket-sized, and sealed on the spot."
+    },
+    "roadmap": {
+      "eyebrow": "Making process",
+      "title": "Nine milestones to a working prototype",
+      "subtitle": "Every step followed one non-negotiable rule, from early desk research to user feedback."
+    },
+    "gallery": {
+      "eyebrow": "Product gallery",
+      "title": "Closer look at wrapwise",
+      "subtitle": "Browse product prototypes, packaging studies, and campaign visuals."
+    },
+    "market": {
+      "eyebrow": "Market context",
+      "title": "Why this matters at scale",
+      "subtitle": "Key figures behind sanitary waste handling and our target space. Missing citations are flagged clearly."
+    },
+    "costs": {
+      "eyebrow": "Costing (INR)",
+      "title": "Unit economics & sampling",
+      "subtitle": "Production estimates at 1,000 / 5,000 / 10,000 units alongside early prototyping spend."
+    },
+    "team": {
+      "eyebrow": "The makers",
+      "title": "Team Crimson",
+      "subtitle": "Built at PCCOE, Pune for the SBI Youth Ideathon 2026."
+    },
+    "contact": {
+      "eyebrow": "Get in touch",
+      "title": "Connect with Team Crimson",
+      "subtitle": "Questions, feedback, or pilot conversations around wrapwise."
+    }
+  }
+}

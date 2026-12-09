@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>wrapwise — Our making journey | SBI Youth Ideathon 2026</title>
+  <meta name="description" content="wrapwise by Team Crimson (PCCOE, Pune) for SBI Youth Ideathon 2026 — a pocket-sized stapler-shaped compostable bag dispenser with a built-in heat sealer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#journey">Skip to content</a>
+
+  <!-- Floating quick-jump nav (appears after scrolling past hero) -->
+  <nav class="floating-nav" id="floating-nav" aria-label="Section navigation" aria-hidden="true">
+    <a class="floating-nav__brand" href="#hero" tabindex="-1">wrapwise</a>
+    <div class="floating-nav__links">
+      <a href="#journey" tabindex="-1">Who it's for</a>
+      <a href="#roadmap" tabindex="-1">Roadmap</a>
+      <a href="#gallery" tabindex="-1">Gallery</a>
+      <a href="#market" tabindex="-1">Market</a>
+      <a href="#costs" tabindex="-1">Costs</a>
+      <a href="#team" tabindex="-1">Team</a>
+      <a href="#contact" tabindex="-1">Contact</a>
+    </div>
+  </nav>
+
+  <!-- 1. HERO -->
+  <header class="hero" id="hero">
+    <img src="./assets/squiggle-lime.svg" alt="" class="hero-squiggle hero-squiggle--tl" aria-hidden="true">
+    <img src="./assets/squiggle-lime.svg" alt="" class="hero-squiggle hero-squiggle--br" aria-hidden="true">
+
+    <div class="hero__inner">
+      <div class="hero__logo" id="hero-logo">
+        <img src="./assets/logo-white.svg" alt="wrapwise" class="hero__logo-img">
+      </div>
+      <h1 class="hero__headline" id="hero-headline">Our making journey</h1>
+      <p class="hero__meta" id="hero-meta">SBI Youth Ideathon 2026 · Team Crimson · PCCOE, Pune</p>
+    </div>
+
+    <a class="hero__scroll-cue" href="#journey" id="hero-scroll-cue" aria-label="Scroll down to who it's for">
+      <span class="hero__scroll-text" id="hero-scroll-text">Scroll to explore</span>
+      <svg class="hero__scroll-arrow" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  </header>
+
+  <main>
+    <!-- 2. WHO IT'S FOR -->
+    <section class="section section--journey" id="journey" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="journey-eyebrow">Who it's for</span>
+          <h2 class="section-title" id="journey-title">Five moments from panic to peace of mind</h2>
+          <p class="section-subtitle" id="journey-subtitle">Designed for real moments away from a bin — discreet, pocket-sized, and sealed on the spot.</p>
+        </div>
+
+        <div class="journey-board" id="journey-board">
+          <svg class="journey-curve" id="journey-curve" aria-hidden="true" preserveAspectRatio="none">
+            <path class="journey-curve__casing" id="journey-curve-casing" d="" />
+            <path class="journey-curve__line" id="journey-curve-line" d="" />
+          </svg>
+          <ol class="journey-stages" id="journey-stages"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ROADMAP -->
+    <section class="section section--roadmap" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="roadmap-eyebrow">Making process</span>
+          <h2 class="section-title" id="roadmap-title">Nine milestones to a working prototype</h2>
+          <p class="section-subtitle" id="roadmap-subtitle">Every step followed one non-negotiable rule, from early desk research to user feedback.</p>
+        </div>
+
+        <div class="roadmap-timeline" id="roadmap-timeline">
+          <div class="roadmap-spine" aria-hidden="true"></div>
+          <ol class="roadmap-list" id="roadmap-list"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PRODUCT GALLERY -->
+    <section class="section section--gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="gallery-eyebrow">Product gallery</span>
+          <h2 class="section-title" id="gallery-title">Closer look at wrapwise</h2>
+          <p class="section-subtitle" id="gallery-subtitle">Browse product prototypes, packaging studies, and campaign visuals.</p>
+        </div>
+
+        <div class="gallery-tabs" id="gallery-tabs" role="tablist" aria-label="Gallery categories"></div>
+        <div class="gallery-panel" id="gallery-panel" role="tabpanel">
+          <div class="gallery-masonry" id="gallery-masonry"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MARKET -->
+    <section class="section section--market" id="market" aria-labelledby="market-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="market-eyebrow">Market context</span>
+          <h2 class="section-title" id="market-title">Why this matters at scale</h2>
+          <p class="section-subtitle" id="market-subtitle">Key figures behind sanitary waste handling and our target space. Missing citations are flagged clearly.</p>
+        </div>
+
+        <div class="market-grid" id="market-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. COSTS -->
+    <section class="section section--costs" id="costs" aria-labelledby="costs-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="costs-eyebrow">Costing (INR)</span>
+          <h2 class="section-title" id="costs-title">Unit economics &amp; sampling</h2>
+          <p class="section-subtitle" id="costs-subtitle">Production estimates at 1,000 / 5,000 / 10,000 units alongside early prototyping spend.</p>
+        </div>
+
+        <div class="costs-stack">
+          <article class="card cost-card" aria-labelledby="cost-scale-title">
+            <h3 class="cost-card__title" id="cost-scale-title">Product and packaging at scale</h3>
+            <div class="table-scroll" id="cost-scale-wrap"></div>
+          </article>
+
+          <article class="card cost-card" aria-labelledby="cost-sampling-title">
+            <h3 class="cost-card__title" id="cost-sampling-title">Sampling</h3>
+            <div class="table-scroll" id="cost-sampling-wrap"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TEAM -->
+    <section class="section section--team" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="team-eyebrow">The makers</span>
+          <h2 class="section-title" id="team-title">Team Crimson</h2>
+          <p class="section-subtitle" id="team-subtitle">Built at PCCOE, Pune for the SBI Youth Ideathon 2026.</p>
+        </div>
+
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. CONTACT -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" id="contact-eyebrow">Get in touch</span>
+          <h2 class="section-title" id="contact-title">Connect with Team Crimson</h2>
+          <p class="section-subtitle" id="contact-subtitle">Questions, feedback, or pilot conversations around wrapwise.</p>
+        </div>
+
+        <div class="card contact-card" id="contact-card"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__brand">wrapwise</p>
+      <p class="site-footer__copy" id="footer-copy">© 2026 Team Crimson · wrapwise</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog card">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close image preview">
+        <span aria-hidden="true">×</span>
+      </button>
+      <div class="lightbox__media">
+        <img src="" alt="" id="lightbox-img">
+      </div>
+      <div class="lightbox__bar">
+        <div class="lightbox__meta">
+          <span class="lightbox__counter" id="lightbox-counter">1 / 3</span>
+          <p class="lightbox__caption" id="lightbox-caption"></p>
+        </div>
+        <div class="lightbox__controls">
+          <button type="button" class="lightbox__btn" id="lightbox-prev" aria-label="Previous image">← Prev</button>
+          <button type="button" class="lightbox__btn" id="lightbox-next" aria-label="Next image">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

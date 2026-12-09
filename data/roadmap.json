@@ -1,0 +1,85 @@
+{
+  "milestones": [
+    {
+      "step": 1,
+      "title": "Spot the problem",
+      "description": "84% of waste workers find sanitary waste in regular garbage. In Delhi, 0% segregate it.",
+      "rule": "Every statistic needs a source.",
+      "image": "assets/roadmap/step-1.jpg",
+      "webp": "",
+      "alt": "Milestone 1: Spot the problem"
+    },
+    {
+      "step": 2,
+      "title": "Define & ideate",
+      "description": "Our fix: a stapler-shaped bag dispenser with a built-in heat sealer.",
+      "rule": "The fix must work on the spot, without a bin.",
+      "image": "assets/roadmap/step-2.jpg",
+      "webp": "",
+      "alt": "Milestone 2: Define and ideate"
+    },
+    {
+      "step": 3,
+      "title": "Choose materials",
+      "description": "Matched consumables and enclosure parts to sustainable, printable polymers.",
+      "rule": "Compostable starch-based film for the bags, and PLA and PETG for the parts.",
+      "image": "assets/roadmap/step-3.jpg",
+      "webp": "",
+      "alt": "Milestone 3: Choose materials"
+    },
+    {
+      "step": 4,
+      "title": "First 3D model",
+      "description": "Mapped out component geometry and internal stacking order before building CAD.",
+      "rule": "Sketch how the parts stack before modelling.",
+      "image": "assets/roadmap/step-4.jpg",
+      "webp": "",
+      "alt": "Milestone 4: First 3D model"
+    },
+    {
+      "step": 5,
+      "title": "Precision CAD",
+      "description": "Finalised pocket-friendly outer dimensions and dedicated zones for bags and sealing.",
+      "rule": "Body 132 × 50 × 44 mm, bag box 48 mm, sealer 84 mm.",
+      "image": "assets/roadmap/step-5.jpg",
+      "webp": "",
+      "alt": "Milestone 5: Precision CAD"
+    },
+    {
+      "step": 6,
+      "title": "Render & visualise",
+      "description": "Styled each sub-assembly in distinct finishes to verify ergonomics and visual clarity.",
+      "rule": "Colour-code by material (grey press top, dark housing, purple bags).",
+      "image": "assets/roadmap/step-6.jpg",
+      "webp": "",
+      "alt": "Milestone 6: Render and visualise"
+    },
+    {
+      "step": 7,
+      "title": "Prepare for printing",
+      "description": "Oriented all enclosure pieces for clean, reliable single-plate FDM manufacturing.",
+      "rule": "No supports, and five parts fit one 144 × 162 mm plate.",
+      "image": "assets/roadmap/step-7.jpg",
+      "webp": "",
+      "alt": "Milestone 7: Prepare for printing"
+    },
+    {
+      "step": 8,
+      "title": "Fit-out & assembly",
+      "description": "Separated power electronics and mechanical sealing hardware across the two shell halves.",
+      "rule": "The hollow base holds the battery, board and wires; the press top holds the springs, switch and heater.",
+      "image": "assets/roadmap/step-8.jpg",
+      "webp": "",
+      "alt": "Milestone 8: Fit-out and assembly"
+    },
+    {
+      "step": 9,
+      "title": "Feedback & pitch",
+      "description": "Four peers liked the discreet, pocket-sized, eco-conscious idea.",
+      "rule": "Test with real users before pitching.",
+      "image": "assets/roadmap/step-9.jpg",
+      "webp": "",
+      "alt": "Milestone 9: Feedback and pitch"
+    }
+  ]
+}

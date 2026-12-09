@@ -1,0 +1,49 @@
+{
+  "stages": [
+    {
+      "id": "struggle",
+      "stage": "Struggle",
+      "feeling": "Anxious",
+      "does": "Carries used sanitary waste while searching for a bin or wrapped tissue in a public restroom or transit stop.",
+      "thinks": "There is nowhere hygienic or discreet to dispose of this right now.",
+      "feels": "Uncomfortable, rushed, and worried about odour, leaks, or embarrassment.",
+      "outcome": "Often forced into makeshift wrapping or mixing waste into general bins."
+    },
+    {
+      "id": "discover",
+      "stage": "Discover",
+      "feeling": "Curious",
+      "does": "Spots wrapwise — a compact, stapler-sized dispenser with compostable bags and an integrated sealer.",
+      "thinks": "Wait — does this really seal a bag shut on the spot without needing a bin nearby?",
+      "feels": "Intrigued by the familiar stapler form factor and discreet purple compostable film.",
+      "outcome": "Picks up wrapwise to keep in a pocket or everyday tote."
+    },
+    {
+      "id": "use",
+      "stage": "Use",
+      "feeling": "Confident",
+      "does": "Pulls a starch-based bag from the 48 mm compartment, places the item inside, and presses the 84 mm sealer.",
+      "thinks": "One quick press and it is completely sealed and ready to carry.",
+      "feels": "Assured, in control, and unhurried even without a dustbin in sight.",
+      "outcome": "Creates a tight, leak-free, odour-locked compostable pouch in seconds."
+    },
+    {
+      "id": "resolved",
+      "stage": "Resolved",
+      "feeling": "Relieved",
+      "does": "Tucks the sealed pouch away cleanly until reaching a proper sanitary or segregated waste bin.",
+      "thinks": "No mess, no stress, and nothing ends up mixed into regular garbage.",
+      "feels": "At ease and unburdened for the rest of the day.",
+      "outcome": "Keeps personal hygiene private while preventing improper disposal."
+    },
+    {
+      "id": "share",
+      "stage": "Share",
+      "feeling": "Empowered",
+      "does": "Recommends wrapwise to friends and peers as an everyday pocket essential.",
+      "thinks": "Something this small and thoughtful should be standard everywhere.",
+      "feels": "Proud to carry an eco-conscious fix that respects both users and waste workers.",
+      "outcome": "Word-of-mouth adoption builds cleaner disposal habits across campuses and cities."
+    }
+  ]
+}
