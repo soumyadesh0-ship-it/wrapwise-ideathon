@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140" fill="none" role="img" aria-label="wrapwise butterfly mark">
+  <!-- Placeholder stylised butterfly — replace with your official butterfly.svg -->
+  <path
+    d="M84 68 C74 34, 34 14, 18 32 C4 48, 22 74, 58 76 C32 82, 22 104, 38 118 C54 130, 78 112, 85 84 Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M96 68 C106 34, 146 14, 162 32 C176 48, 158 74, 122 76 C148 82, 158 104, 142 118 C126 130, 102 112, 95 84 Z"
+    fill="#FFFFFF"
+  />
+  <rect x="85" y="42" width="10" height="58" rx="5" fill="#FFFFFF" />
+  <path d="M87 44 C82 28, 72 22, 66 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+  <path d="M93 44 C98 28, 108 22, 114 24" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" />
+</svg>

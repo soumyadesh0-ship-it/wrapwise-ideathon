@@ -1,0 +1,116 @@
+:root {
+  --brand-pink: #F12D97;
+  --brand-lime: #C1FF72;
+  --brand-mulberry: #5F0032;
+  --brand-cream: #FDF4EB;
+  --brand-white: #FFFFFF;
+  --card-slate: #C8D1D9;
+  --panel-grey: #F0F0F4;
+
+  --font-display: 'Agbalumo', cursive;
+  --font-label: 'Archivo Black', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --radius-card: 24px;
+  --radius-button: 999px;
+
+  /* Optional page background image (defaults to none).
+     Example: --bg-image: url('../assets/backgrounds/pattern.svg'); */
+  --bg-image: none;
+
+  /* Derived transparent backdrop token */
+  --backdrop-mulberry: color-mix(in srgb, var(--brand-mulberry) 82%, transparent);
+}
+
+/* Backgrounds are defined exclusively in theme.css */
+body {
+  background-color: var(--brand-cream);
+  background-image: var(--bg-image);
+  background-repeat: repeat;
+  color: var(--brand-mulberry);
+  font-family: var(--font-body);
+}
+
+.hero__bg--pink {
+  background-color: var(--brand-pink);
+}
+
+.hero__bg--cream {
+  background-color: var(--brand-cream);
+}
+
+.top-nav,
+.top-nav__mobile {
+  background-color: var(--brand-cream);
+}
+
+.card,
+.journey-tile,
+.stat-card,
+.team-card,
+.contact-card,
+.text-card {
+  background-color: var(--card-slate);
+  color: var(--brand-mulberry);
+}
+
+.video-shell,
+.media-panel,
+.popup__media,
+.accordion__trigger,
+.table-scroll,
+.cost-table tbody td {
+  background-color: var(--panel-grey);
+}
+
+.accordion__panel,
+.popup__dialog {
+  background-color: var(--brand-cream);
+}
+
+.popup__backdrop {
+  background-color: var(--backdrop-mulberry);
+}
+
+.btn-primary,
+.chip-lime,
+.step-badge,
+.gallery-tab[aria-selected="true"],
+.cost-table tfoot td {
+  background-color: var(--brand-lime);
+  color: var(--brand-mulberry);
+}
+
+.btn-secondary,
+.gallery-tab,
+.nav-toggle {
+  background-color: transparent;
+  color: var(--brand-mulberry);
+}
+
+.cost-table thead th {
+  background-color: var(--card-slate);
+  color: var(--brand-mulberry);
+}
+
+.site-footer {
+  background-color: var(--brand-pink);
+  color: var(--brand-white);
+}
+
+/* Mulberry sticker outline for white SVG logos on pink, plus mulberry tint layer */
+.hero-logo--white {
+  filter:
+    drop-shadow(2px 0 0 var(--brand-mulberry))
+    drop-shadow(-2px 0 0 var(--brand-mulberry))
+    drop-shadow(0 2px 0 var(--brand-mulberry))
+    drop-shadow(0 -2px 0 var(--brand-mulberry))
+    drop-shadow(1.5px 1.5px 0 var(--brand-mulberry))
+    drop-shadow(-1.5px -1.5px 0 var(--brand-mulberry))
+    drop-shadow(1.5px -1.5px 0 var(--brand-mulberry))
+    drop-shadow(-1.5px 1.5px 0 var(--brand-mulberry));
+}
+
+.hero-logo--mulberry {
+  filter: brightness(0) saturate(100%) invert(8%) sepia(93%) saturate(4730%) hue-rotate(316deg) brightness(62%) contrast(109%);
+}

@@ -1,0 +1,1017 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--brand-mulberry);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand-mulberry);
+  outline-offset: 3px;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -120px;
+  z-index: 200;
+  padding: 0.55rem 1.1rem;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--brand-mulberry);
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.container {
+  width: 100%;
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   BUTTONS & LABELS
+   -------------------------------------------------------------------------- */
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.5rem;
+  border-radius: var(--radius-button);
+  font-family: var(--font-label);
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid transparent;
+  transition: transform 0.16s ease;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover {
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.btn-secondary {
+  border-color: var(--brand-mulberry);
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+}
+
+.chip-lime {
+  display: inline-block;
+  padding: 0.25rem 0.85rem;
+  border-radius: var(--radius-button);
+  font-family: var(--font-label);
+  font-size: 0.75rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.card,
+.text-card,
+.journey-tile,
+.stat-card,
+.team-card,
+.contact-card {
+  border-radius: var(--radius-card);
+  border: none;
+  box-shadow: none;
+}
+
+/* --------------------------------------------------------------------------
+   A. HERO (260vh scroll-driven intro with 100vh sticky stage)
+   -------------------------------------------------------------------------- */
+.hero {
+  position: relative;
+  height: 260vh;
+}
+
+.hero__stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero__bg--pink {
+  z-index: 0;
+}
+
+.hero__bg--cream {
+  z-index: 1;
+  opacity: 0;
+}
+
+.hero__squiggle {
+  position: absolute;
+  width: clamp(120px, 24vw, 290px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 2;
+}
+
+.hero__squiggle--tl {
+  top: 0;
+  left: 0;
+}
+
+.hero__squiggle--br {
+  bottom: 0;
+  right: 0;
+}
+
+.hero__lockup {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  will-change: transform;
+}
+
+.hero__butterfly,
+.hero__wordmark {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  will-change: transform, opacity;
+}
+
+.hero__butterfly {
+  width: clamp(140px, 38vw, 210px);
+}
+
+.hero__wordmark {
+  width: clamp(160px, 44vw, 220px);
+  opacity: 0;
+}
+
+.hero__layer {
+  grid-area: 1 / 1;
+  width: 100%;
+  height: auto;
+  will-change: opacity;
+}
+
+.hero-logo--mulberry {
+  opacity: 0;
+}
+
+.hero__scroll-hint {
+  position: relative;
+  z-index: 3;
+  margin-top: 0.5rem;
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--brand-mulberry);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* --------------------------------------------------------------------------
+   4. STICKY TOP NAVIGATION (after hero)
+   -------------------------------------------------------------------------- */
+.top-nav {
+  position: sticky;
+  top: 0;
+  z-index: 70;
+  border-bottom: 2px solid var(--card-slate);
+}
+
+.top-nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 58px;
+}
+
+.top-nav__brand {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  color: var(--brand-pink);
+  text-decoration: none;
+}
+
+.top-nav__brand:hover {
+  text-decoration: none;
+}
+
+.top-nav__links {
+  display: none;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.top-nav__links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.nav-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--brand-mulberry);
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.top-nav__mobile {
+  border-top: 1px solid var(--card-slate);
+  padding: 0.75rem 1.25rem 1rem;
+}
+
+.top-nav__mobile[hidden] {
+  display: none;
+}
+
+.top-nav__mobile-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.top-nav__mobile-list a {
+  display: block;
+  padding: 0.4rem 0;
+  font-weight: 500;
+}
+
+/* --------------------------------------------------------------------------
+   SECTIONS COMMON & CORNER DECOR
+   -------------------------------------------------------------------------- */
+.section {
+  position: relative;
+  padding-block: 4rem;
+  scroll-margin-top: 4.5rem;
+  overflow: hidden;
+}
+
+.section > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.section-decor {
+  position: absolute;
+  width: clamp(96px, 16vw, 180px);
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.section-decor--tr {
+  top: 0.5rem;
+  right: 0;
+}
+
+.section-decor--bl {
+  bottom: 0.5rem;
+  left: 0;
+  transform: rotate(180deg);
+}
+
+.section-head {
+  margin-bottom: 2rem;
+  max-width: 660px;
+}
+
+.section-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(2rem, 4.8vw, 3.1rem);
+  line-height: 1.15;
+  color: var(--brand-pink);
+}
+
+.section-caption {
+  margin: 0.55rem 0 0;
+  font-family: var(--font-label);
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  color: var(--brand-mulberry);
+}
+
+.section-subtitle {
+  margin: 0.65rem 0 0;
+  font-size: 1rem;
+  color: var(--brand-mulberry);
+}
+
+/* --------------------------------------------------------------------------
+   B. OVERVIEW VIDEO
+   -------------------------------------------------------------------------- */
+.video-shell {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  padding: 0.75rem;
+}
+
+.video-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: calc(var(--radius-card) - 8px);
+  overflow: hidden;
+}
+
+.video-frame video,
+.video-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  object-fit: cover;
+}
+
+/* --------------------------------------------------------------------------
+   C. PROBLEM AND SOLUTION
+   -------------------------------------------------------------------------- */
+.text-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.text-card {
+  padding: 1.5rem;
+}
+
+.text-card__label {
+  display: inline-block;
+  margin-bottom: 0.7rem;
+}
+
+.text-card__title {
+  margin: 0 0 0.6rem;
+  font-family: var(--font-label);
+  font-size: 1.1rem;
+  color: var(--brand-mulberry);
+}
+
+.text-card__body {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+/* --------------------------------------------------------------------------
+   D. THE JOURNEY (2 cols mobile, 3x3 grid desktop)
+   -------------------------------------------------------------------------- */
+.journey-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.journey-tile {
+  padding: 1.1rem;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+  transition: transform 0.16s ease;
+}
+
+.journey-tile:hover {
+  transform: translateY(-3px);
+}
+
+.step-badge {
+  display: inline-grid;
+  place-items: center;
+  min-width: 2.1rem;
+  height: 2.1rem;
+  padding-inline: 0.5rem;
+  border-radius: var(--radius-button);
+  font-family: var(--font-label);
+  font-size: 0.85rem;
+}
+
+.journey-tile__title {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: 0.98rem;
+  line-height: 1.25;
+}
+
+.journey-tile__summary {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+/* --------------------------------------------------------------------------
+   E. PRODUCT AND PACKAGING CTA
+   -------------------------------------------------------------------------- */
+.gallery-cta-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.65rem;
+}
+
+.gallery-cta-box__text {
+  margin: 0;
+  max-width: 52ch;
+}
+
+/* --------------------------------------------------------------------------
+   F & G. ACCORDIONS (Why this matters & Costs)
+   -------------------------------------------------------------------------- */
+.accordion {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.accordion__trigger {
+  width: 100%;
+  border: none;
+  padding: 1.35rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radius-card);
+}
+
+.accordion__heading {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(1.65rem, 3.8vw, 2.5rem);
+  line-height: 1.15;
+  color: var(--brand-pink);
+}
+
+.accordion__icon {
+  flex-shrink: 0;
+  width: 2.3rem;
+  height: 2.3rem;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--brand-mulberry);
+  display: grid;
+  place-items: center;
+  font-family: var(--font-label);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.accordion__panel {
+  padding: 1.5rem 0.25rem 0.5rem;
+}
+
+.accordion__panel[hidden] {
+  display: none;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.stat-card {
+  padding: 1.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.stat-card__value {
+  font-family: var(--font-display);
+  font-size: clamp(2.1rem, 4.5vw, 3rem);
+  line-height: 1.05;
+  color: var(--brand-pink);
+}
+
+.stat-card__label {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.stat-card__check {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.stats-source {
+  margin: 1.25rem 0 0;
+  font-size: 0.88rem;
+}
+
+.stats-source a {
+  text-decoration: underline;
+}
+
+/* Costs */
+.costs-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.cost-block__title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-label);
+  font-size: 1.05rem;
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: var(--radius-card);
+  padding: 0.25rem;
+}
+
+.cost-table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.cost-table th,
+.cost-table td {
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  border-bottom: 1px solid var(--brand-cream);
+}
+
+.cost-table thead th {
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.cost-table .num {
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.cost-table .is-total,
+.cost-table tfoot td {
+  font-weight: 700;
+}
+
+.cost-table tfoot td {
+  border-bottom: none;
+}
+
+/* --------------------------------------------------------------------------
+   H. TEAM
+   -------------------------------------------------------------------------- */
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.team-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.team-card__media {
+  padding: 0.75rem 0.75rem 0;
+}
+
+.team-card__img-wrap {
+  aspect-ratio: 4 / 3;
+  border-radius: calc(var(--radius-card) - 8px);
+  overflow: hidden;
+}
+
+.team-card__img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.team-card__body {
+  padding: 1.15rem 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  flex: 1;
+}
+
+.team-card__name {
+  margin: 0;
+  font-family: var(--font-label);
+  font-size: 1.05rem;
+}
+
+.team-card__role,
+.team-card__college,
+.team-card__phone,
+.team-card__email {
+  margin: 0;
+  font-size: 0.88rem;
+}
+
+.team-card__actions {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* --------------------------------------------------------------------------
+   I. CONTACT & FOOTER
+   -------------------------------------------------------------------------- */
+.contact-card {
+  padding: 1.5rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.15rem;
+}
+
+.contact-item__label {
+  display: block;
+  font-family: var(--font-label);
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.contact-item__value {
+  font-size: 1rem;
+  font-weight: 500;
+  word-break: break-word;
+}
+
+.site-footer {
+  padding-block: 2.25rem;
+}
+
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.site-footer__brand {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  color: var(--brand-white);
+}
+
+.site-footer__copy {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--brand-white);
+}
+
+/* --------------------------------------------------------------------------
+   POPUPS (Step Detail, Gallery Tabs, Enlarged Image)
+   -------------------------------------------------------------------------- */
+.popup[hidden] {
+  display: none;
+}
+
+.popup {
+  position: fixed;
+  inset: 0;
+  z-index: 150;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+}
+
+.popup__backdrop {
+  position: absolute;
+  inset: 0;
+}
+
+.popup__dialog {
+  position: relative;
+  z-index: 2;
+  width: min(94vw, 860px);
+  max-height: 90vh;
+  border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.popup__head {
+  padding: 1.1rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  border-bottom: 2px solid var(--card-slate);
+}
+
+.popup__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.2vw, 2rem);
+  line-height: 1.15;
+  color: var(--brand-pink);
+}
+
+.popup__close {
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--brand-mulberry);
+  background: transparent;
+  font-family: var(--font-label);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.popup__body {
+  padding: 1.25rem 1.35rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.popup__media {
+  border-radius: calc(var(--radius-card) - 8px);
+  overflow: hidden;
+  aspect-ratio: 16 / 10;
+}
+
+.popup__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.popup__desc {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.popup__rule {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.popup__foot {
+  padding: 0.95rem 1.35rem;
+  border-top: 2px solid var(--card-slate);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+/* Gallery Popup */
+.gallery-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.gallery-tab {
+  padding: 0.55rem 1.05rem;
+  border-radius: var(--radius-button);
+  border: 2px solid var(--brand-mulberry);
+  font-family: var(--font-label);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.gallery-tab[aria-selected="true"] {
+  border-color: transparent;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.gallery-thumb {
+  padding: 0;
+  border: none;
+  border-radius: calc(var(--radius-card) - 8px);
+  overflow: hidden;
+  cursor: zoom-in;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.gallery-thumb__img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.gallery-thumb__cap {
+  padding: 0.65rem 0.85rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+}
+
+.zoom-dialog {
+  width: min(94vw, 940px);
+}
+
+.zoom-media {
+  max-height: 72vh;
+  display: grid;
+  place-items: center;
+  border-radius: calc(var(--radius-card) - 8px);
+  overflow: hidden;
+}
+
+.zoom-media img {
+  max-height: 70vh;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE BREAKPOINTS
+   -------------------------------------------------------------------------- */
+@media (min-width: 600px) {
+  .container {
+    padding-inline: 1.75rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .top-nav__links {
+    display: flex;
+  }
+
+  .nav-toggle,
+  .top-nav__mobile {
+    display: none;
+  }
+
+  .text-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .journey-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 960px) {
+  .section {
+    padding-block: 5rem;
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   PREFERS REDUCED MOTION
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .hero {
+    height: 100vh;
+    height: 100svh;
+  }
+}
