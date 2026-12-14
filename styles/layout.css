@@ -1015,3 +1015,18 @@ a:hover {
     height: 100svh;
   }
 }
+
+.team-grid--mentor {
+  margin-top: 1.25rem;
+}
+
+@media (min-width: 960px) {
+  .team-grid--mentor {
+    display: flex;
+    justify-content: center;
+  }
+
+  .team-grid--mentor .team-card {
+    width: calc((100% - 3 * 1.25rem) / 4);
+  }
+}

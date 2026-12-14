@@ -127,33 +127,38 @@ window.SITE = {
     },
 
     // Team photos
+    mentor: {
+      key: 'mentor',
+      url: 'assets/team/mentor.jpeg',
+      alt: 'Portrait photo of mentor Dr. Vrushali Yogesh Bhalerao'
+    },
     team1: {
       key: 'team1',
-      url: 'https://picsum.photos/seed/wrapwise-team-1/1200/900',
-      alt: 'Portrait photo of Member 1, Team Crimson'
+      url: 'assets/team/anay.jpeg',
+      alt: 'Portrait photo of Anay, Team Crimson'
     },
     team2: {
       key: 'team2',
-      url: 'https://picsum.photos/seed/wrapwise-team-2/1200/900',
-      alt: 'Portrait photo of Member 2, Team Crimson'
+      url: 'assets/team/shalmali.jpeg',
+      alt: 'Portrait photo of Shalmali, Team Crimson'
     },
     team3: {
       key: 'team3',
-      url: 'https://picsum.photos/seed/wrapwise-team-3/1200/900',
-      alt: 'Portrait photo of Member 3, Team Crimson'
+      url: 'assets/team/rohan.jpeg',
+      alt: 'Portrait photo of Rohan, Team Crimson'
     },
     team4: {
       key: 'team4',
-      url: 'https://picsum.photos/seed/wrapwise-team-4/1200/900',
-      alt: 'Portrait photo of Member 4, Team Crimson'
+      url: 'assets/team/soumya.jpeg',
+      alt: 'Portrait photo of Soumya Deshmukh, Team Crimson'
     }
   },
 
   video: {
     heading: 'What we are building',
     caption: '60-second overview',
-    src: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4',
-    poster: 'videoPoster',
+    src: 'assets/video/web-video.mov',
+    poster: '',
     youtube: ''
   },
 
@@ -395,9 +400,11 @@ window.SITE = {
     members: [
       {
         photo: 'team1',
-        name: 'Member 1',
-        role: 'TBD',
-        branch: 'TBD',
+        name: 'Anay',
+        imgPosition: '50% 30%',
+        imgZoom: 1.6,
+        role: 'Member',
+        branch: 'CSE (AIML)',
         college: 'PCCOE, Pune',
         linkedin: 'TBD',
         email: 'TBD',
@@ -405,9 +412,11 @@ window.SITE = {
       },
       {
         photo: 'team2',
-        name: 'Member 2',
-        role: 'TBD',
-        branch: 'TBD',
+        name: 'Shalmali',
+        imgPosition: '50% 22%',
+        imgZoom: 1,
+        role: 'Member',
+        branch: 'CSE (AIML)',
         college: 'PCCOE, Pune',
         linkedin: 'TBD',
         email: 'TBD',
@@ -415,9 +424,11 @@ window.SITE = {
       },
       {
         photo: 'team3',
-        name: 'Member 3',
-        role: 'TBD',
-        branch: 'TBD',
+        name: 'Rohan',
+        imgPosition: '50% 18%',
+        imgZoom: 1,
+        role: 'Member',
+        branch: 'CSE (AIML)',
         college: 'PCCOE, Pune',
         linkedin: 'TBD',
         email: 'TBD',
@@ -425,15 +436,28 @@ window.SITE = {
       },
       {
         photo: 'team4',
-        name: 'Member 4',
-        role: 'TBD',
-        branch: 'TBD',
+        name: 'Soumya Deshmukh',
+        imgPosition: '50% 30%',
+        imgZoom: 1,
+        role: 'Member',
+        branch: 'CSE',
         college: 'PCCOE, Pune',
         linkedin: 'TBD',
         email: 'TBD',
         phone: ''
       }
-    ]
+    ],
+    mentor: {
+      isMentor: true,
+      photo: 'mentor',
+      name: 'Dr. Vrushali Yogesh Bhalerao',
+      role: 'Mentor',
+      branch: 'Faculty',
+      college: 'PCCOE, Pune',
+      linkedin: 'TBD',
+      email: 'TBD',
+      phone: ''
+    }
   },
 
   contact: {
