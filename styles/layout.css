@@ -991,7 +991,7 @@ a:hover {
   }
 
   .team-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
   }
 }
 
@@ -1014,4 +1014,10 @@ a:hover {
     height: 100vh;
     height: 100svh;
   }
+}
+
+.cost-block__note {
+  margin-top: 0.6rem;
+  font-size: 0.85rem;
+  opacity: 0.8;
 }

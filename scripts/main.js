@@ -565,6 +565,7 @@
       table.append(thead, tbody, tfoot);
       scroll.append(table);
       block.append(scroll);
+      if (s.note) block.append(el('p', 'cost-block__note', s.note));
       frag.append(block);
     }
 
@@ -611,6 +612,8 @@
       table.append(thead, tbody, tfoot);
       scroll.append(table);
       block.append(scroll);
+      if (samp.note) block.append(el('p', 'cost-block__note', samp.note));
+      
       frag.append(block);
     }
 
@@ -632,7 +635,8 @@
     if (sub && team.subtitle) sub.textContent = team.subtitle;
 
     const frag = document.createDocumentFragment();
-    (team.members || []).forEach((m) => {
+    const mentorFrag = document.createDocumentFragment();
+    [...(team.members || []), team.mentor].filter(Boolean).forEach((m) => {
       const card = el('article', 'team-card');
       const imgData = getImage(m.photo);
 
@@ -642,6 +646,11 @@
       img.src = imgData.url;
       img.alt = imgData.alt || m.name;
       img.loading = 'lazy';
+      if (m.imgPosition) img.style.objectPosition = m.imgPosition;
+      if (m.imgZoom && m.imgZoom !== 1) {
+        img.style.transform = `scale(${m.imgZoom})`;
+        img.style.transformOrigin = m.imgPosition || 'center';
+      }
       imgWrap.append(img);
       media.append(imgWrap);
 
@@ -660,36 +669,31 @@
         body.append(phoneP);
       }
 
-      const emailP = el('p', 'team-card__email');
       if (m.email && m.email !== 'TBD') {
+        const emailP = el('p', 'team-card__email');
         const mail = el('a', '', m.email);
         mail.href = `mailto:${m.email}`;
         emailP.append(mail);
-      } else {
-        emailP.textContent = `Email: ${m.email || 'TBD'}`;
+        body.append(emailP);
       }
-      body.append(emailP);
 
-      const actions = el('div', 'team-card__actions');
       if (m.linkedin && m.linkedin !== 'TBD') {
+        const actions = el('div', 'team-card__actions');
         const li = el('a', 'btn-primary btn-sm', 'LinkedIn');
         li.href = m.linkedin;
         li.target = '_blank';
         li.rel = 'noopener noreferrer';
         actions.append(li);
-      } else {
-        const liBtn = el('button', 'btn-secondary btn-sm', 'LinkedIn (TBD)');
-        liBtn.type = 'button';
-        liBtn.disabled = true;
-        actions.append(liBtn);
+        body.append(actions);
       }
-      body.append(actions);
 
       card.append(media, body);
       frag.append(card);
     });
 
     grid.replaceChildren(frag);
+    const mentorGrid = document.getElementById('mentor-grid');
+    if (mentorGrid) mentorGrid.replaceChildren(mentorFrag);
   }
 
   /* ------------------------------------------------------------------------
@@ -701,6 +705,8 @@
     const heading = document.getElementById('contact-heading');
     const brand = document.getElementById('footer-brand');
     const copy = document.getElementById('footer-copy');
+    if (brand && c && c.footerBrand) brand.textContent = c.footerBrand;
+    if (copy && c && c.footerText) copy.textContent = c.footerText;
     if (!c || !card) return;
 
     if (heading && c.heading) heading.textContent = c.heading;
