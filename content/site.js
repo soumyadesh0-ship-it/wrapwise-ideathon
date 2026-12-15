@@ -325,72 +325,74 @@ window.SITE = {
       rows: [
         {
           item: 'Enclosure parts (PLA / PETG)',
-          units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-          totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
+          units: { 1000: 140, 5000: 130, 10000: 120 },
+          totals: { 1000: 140000, 5000: 650000, 10000: 1200000 }
         },
         {
           item: 'Battery, charging board & wiring',
-          units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-          totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
+          units: { 1000: 200, 5000: 180, 10000: 170 },
+          totals: { 1000: 200000, 5000: 900000, 10000: 1700000 }
         },
         {
           item: 'Heater element, switch & springs',
-          units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-          totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
+          units: { 1000: 100, 5000: 90, 10000: 90 },
+          totals: { 1000: 100000, 5000: 450000, 10000: 900000 }
         },
         {
           item: 'Compostable starch-based bags',
-          units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-          totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
+          units: { 1000: 45, 5000: 45, 10000: 40 },
+          totals: { 1000: 45000, 5000: 225000, 10000: 400000 }
         },
         {
           item: 'Packaging',
-          units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-          totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
+          units: { 1000: 50, 5000: 45, 10000: 45 },
+          totals: { 1000: 50000, 5000: 225000, 10000: 450000 }
         }
       ],
       summaryTotal: {
         label: 'Total estimated cost',
-        units: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' },
-        totals: { 1000: 'TBD', 5000: 'TBD', 10000: 'TBD' }
-      }
+        units: { 1000: 535, 5000: 490, 10000: 465 },
+        totals: { 1000: 535000, 5000: 2450000, 10000: 4650000 }
+      },
+      note: 'Excludes assembly labour, QC/testing, wastage, freight, taxes, tooling, overheads, marketing, warranty and distribution.'
     },
     samplingTable: {
       title: 'Sampling',
       rows: [
         {
           item: '3D print filament (PLA & PETG)',
-          quantity: 'TBD',
-          unitCost: 'TBD',
-          total: 'TBD',
+          quantity: '3 kg',
+          unitCost: 535,
+          total: 1605,
           purpose: 'Prototype enclosure iterations (144 × 162 mm build plate)'
         },
         {
           item: 'Battery, board, heater, switch & springs',
-          quantity: 'TBD',
-          unitCost: 'TBD',
-          total: 'TBD',
+          quantity: '1 set',
+          unitCost: 200,
+          total: 200,
           purpose: 'Functional heat-sealer electronics and press mechanism'
         },
         {
           item: 'Compostable starch-based bag film',
-          quantity: 'TBD',
-          unitCost: 'TBD',
-          total: 'TBD',
+          quantity: '1 sample lot',
+          unitCost: 100,
+          total: 100,
           purpose: 'Bag dispenser fit and heat-seal testing'
         },
         {
           item: 'Sample packaging & print collateral',
-          quantity: 'TBD',
-          unitCost: 'TBD',
-          total: 'TBD',
+          quantity: '5 sets',
+          unitCost: 250,
+          total: 1250,
           purpose: 'Mockups for peer feedback and Ideathon pitch'
         }
       ],
       summaryTotal: {
         label: 'Total sampling spend',
-        total: 'TBD'
-      }
+        total: 3155
+      },
+      note: 'Preliminary estimates, not supplier-confirmed quotations.'
     }
   },
 

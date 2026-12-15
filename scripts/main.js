@@ -565,6 +565,7 @@
       table.append(thead, tbody, tfoot);
       scroll.append(table);
       block.append(scroll);
+      if (s.note) block.append(el('p', 'cost-block__note', s.note));
       frag.append(block);
     }
 
@@ -611,6 +612,8 @@
       table.append(thead, tbody, tfoot);
       scroll.append(table);
       block.append(scroll);
+      if (samp.note) block.append(el('p', 'cost-block__note', samp.note));
+      
       frag.append(block);
     }
 
@@ -685,7 +688,7 @@
       }
 
       card.append(media, body);
-      (m.isMentor ? mentorFrag : frag).append(card);
+      frag.append(card);
     });
 
     grid.replaceChildren(frag);
