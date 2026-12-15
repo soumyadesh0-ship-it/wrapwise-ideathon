@@ -61,69 +61,42 @@ window.SITE = {
     // Gallery: CAD and renders
     cad1: {
       key: 'cad1',
-      url: 'https://picsum.photos/seed/wrapwise-cad-1/1200/900',
-      alt: 'Isometric CAD assembly of the wrapwise enclosure'
+      url: 'assets/gallery/cad/exploded.png',
+      alt: 'Exploded CAD render of the wrapwise enclosure, roll and bag'
     },
     cad2: {
       key: 'cad2',
-      url: 'https://picsum.photos/seed/wrapwise-cad-2/1200/900',
-      alt: 'Exploded view showing 48 mm bag compartment and 84 mm sealer'
+      url: 'assets/gallery/cad/assembled.png',
+      alt: 'Assembled CAD render of wrapwise with a bag being dispensed'
     },
     cad3: {
       key: 'cad3',
-      url: 'https://picsum.photos/seed/wrapwise-cad-3/1200/900',
-      alt: 'Colour-coded material render: grey press top, dark housing, purple bags'
+      url: 'assets/gallery/cad/assembled-iso.png',
+      alt: 'Isometric assembled CAD render of wrapwise'
     },
 
     // Gallery: Product photos
     prod1: {
       key: 'prod1',
-      url: 'https://picsum.photos/seed/wrapwise-prod-1/1200/900',
-      alt: '3D-printed wrapwise stapler-shaped prototype'
+      url: 'assets/gallery/product/device-in-box-1.jpeg',
+      alt: 'wrapwise device in its gift box with stickers'
     },
     prod2: {
       key: 'prod2',
-      url: 'https://picsum.photos/seed/wrapwise-prod-2/1200/900',
-      alt: 'Close-up of the wrapwise press-top heat sealer'
-    },
-    prod3: {
-      key: 'prod3',
-      url: 'https://picsum.photos/seed/wrapwise-prod-3/1200/900',
-      alt: 'Open housing showing base electronics and press-top mechanism'
+      url: 'assets/gallery/product/device-in-box-2.jpeg',
+      alt: 'wrapwise device in its gift box with sticker sheets'
     },
 
     // Gallery: Packaging
     pack1: {
       key: 'pack1',
-      url: 'https://picsum.photos/seed/wrapwise-pack-1/1200/900',
-      alt: 'Outer retail sleeve and box mockup for wrapwise'
+      url: 'assets/gallery/packaging/refill-rolls.jpeg',
+      alt: 'Refillable Bioplast bag rolls retail box'
     },
     pack2: {
       key: 'pack2',
-      url: 'https://picsum.photos/seed/wrapwise-pack-2/1200/900',
-      alt: 'wrapwise device packaged alongside a compostable bag refill'
-    },
-    pack3: {
-      key: 'pack3',
-      url: 'https://picsum.photos/seed/wrapwise-pack-3/1200/900',
-      alt: 'Starch-based purple refill roll in compact carton'
-    },
-
-    // Gallery: Marketing
-    mkt1: {
-      key: 'mkt1',
-      url: 'https://picsum.photos/seed/wrapwise-mkt-1/1200/900',
-      alt: 'wrapwise campaign poster for SBI Youth Ideathon 2026'
-    },
-    mkt2: {
-      key: 'mkt2',
-      url: 'https://picsum.photos/seed/wrapwise-mkt-2/1200/900',
-      alt: 'Everyday carry lifestyle visual showing pocket-sized scale'
-    },
-    mkt3: {
-      key: 'mkt3',
-      url: 'https://picsum.photos/seed/wrapwise-mkt-3/1200/900',
-      alt: 'Team Crimson ideathon presentation visual'
+      url: 'assets/gallery/packaging/shipping-box.jpeg',
+      alt: 'wrapwise mailer box with "wrap. seal. move on." print'
     },
 
     // Team photos
@@ -259,8 +232,7 @@ window.SITE = {
 
   gallery: {
     heading: 'Product & packaging',
-    subtitle: 'Inspect CAD assemblies, printed prototypes, packaging mockups, and campaign visuals.',
-    buttonLabel: 'See product and packaging',
+    subtitle: 'CAD renders, product photos and packaging.',
     tabs: [
       {
         id: 'cad',
@@ -270,17 +242,12 @@ window.SITE = {
       {
         id: 'product',
         label: 'Product photos',
-        images: ['prod1', 'prod2', 'prod3']
+        images: ['prod1', 'prod2']
       },
       {
         id: 'packaging',
         label: 'Packaging',
-        images: ['pack1', 'pack2', 'pack3']
-      },
-      {
-        id: 'marketing',
-        label: 'Marketing',
-        images: ['mkt1', 'mkt2', 'mkt3']
+        images: ['pack1', 'pack2']
       }
     ]
   },
@@ -355,44 +322,6 @@ window.SITE = {
         totals: { 1000: 535000, 5000: 2450000, 10000: 4650000 }
       },
       note: 'Excludes assembly labour, QC/testing, wastage, freight, taxes, tooling, overheads, marketing, warranty and distribution.'
-    },
-    samplingTable: {
-      title: 'Sampling',
-      rows: [
-        {
-          item: '3D print filament (PLA & PETG)',
-          quantity: '3 kg',
-          unitCost: 535,
-          total: 1605,
-          purpose: 'Prototype enclosure iterations (144 × 162 mm build plate)'
-        },
-        {
-          item: 'Battery, board, heater, switch & springs',
-          quantity: '1 set',
-          unitCost: 200,
-          total: 200,
-          purpose: 'Functional heat-sealer electronics and press mechanism'
-        },
-        {
-          item: 'Compostable starch-based bag film',
-          quantity: '1 sample lot',
-          unitCost: 100,
-          total: 100,
-          purpose: 'Bag dispenser fit and heat-seal testing'
-        },
-        {
-          item: 'Sample packaging & print collateral',
-          quantity: '5 sets',
-          unitCost: 250,
-          total: 1250,
-          purpose: 'Mockups for peer feedback and Ideathon pitch'
-        }
-      ],
-      summaryTotal: {
-        label: 'Total sampling spend',
-        total: 3155
-      },
-      note: 'Preliminary estimates, not supplier-confirmed quotations.'
     }
   },
 

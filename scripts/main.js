@@ -409,12 +409,10 @@
 
     const heading = document.getElementById('product-heading');
     const sub = document.getElementById('product-subtitle');
-    const openBtn = document.getElementById('open-gallery-btn');
     const tabsWrap = document.getElementById('gallery-tabs');
 
     if (heading && gal.heading) heading.textContent = gal.heading;
     if (sub && gal.subtitle) sub.textContent = gal.subtitle;
-    if (openBtn && gal.buttonLabel) openBtn.textContent = gal.buttonLabel;
 
     if (tabsWrap && gal.tabs && gal.tabs.length) {
       activeGalleryTab = gal.tabs[0].id;
@@ -441,9 +439,6 @@
       renderGalleryGrid();
     }
 
-    openBtn?.addEventListener('click', () => {
-      openPopup('gallery-popup', openBtn);
-    });
   }
 
   /* ------------------------------------------------------------------------
@@ -499,7 +494,6 @@
       }
     }
 
-    setupAccordion('market-toggle', 'market-panel');
   }
 
   function renderCosts() {
@@ -618,7 +612,6 @@
     }
 
     stack.replaceChildren(frag);
-    setupAccordion('costs-toggle', 'costs-panel');
   }
 
   /* ------------------------------------------------------------------------

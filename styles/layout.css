@@ -518,7 +518,8 @@ a:hover {
   justify-content: space-between;
   gap: 1rem;
   text-align: left;
-  cursor: pointer;
+  cursor: default;
+  pointer-events: none;
   border-radius: var(--radius-card);
 }
 

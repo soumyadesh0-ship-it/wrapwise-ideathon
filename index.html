@@ -109,10 +109,9 @@
         <div class="section-head">
           <h2 class="section-title" id="product-heading">Product &amp; packaging</h2>
         </div>
-        <div class="card gallery-cta-box">
-          <p class="gallery-cta-box__text" id="product-subtitle"></p>
-          <button type="button" class="btn-primary" id="open-gallery-btn">See product and packaging</button>
-        </div>
+        <p class="section-subtitle" id="product-subtitle"></p>
+        <div class="gallery-tabs" id="gallery-tabs" role="tablist" aria-label="Gallery categories"></div>
+        <div class="gallery-grid" id="gallery-grid" role="tabpanel"></div>
       </div>
     </section>
 
@@ -120,11 +119,10 @@
     <section class="section" id="market" aria-labelledby="market-heading">
       <div class="container">
         <div class="accordion">
-          <button type="button" class="accordion__trigger" id="market-toggle" aria-expanded="false" aria-controls="market-panel">
+          <button type="button" class="accordion__trigger" id="market-toggle" aria-expanded="true" tabindex="-1" aria-controls="market-panel">
             <span class="accordion__heading" id="market-heading">Why this matters</span>
-            <span class="accordion__icon" aria-hidden="true">+</span>
           </button>
-          <div class="accordion__panel" id="market-panel" hidden>
+          <div class="accordion__panel" id="market-panel">
             <div class="stats-grid" id="stats-grid"></div>
             <p class="stats-source" id="stats-source"></p>
           </div>
@@ -136,11 +134,10 @@
     <section class="section" id="costs" aria-labelledby="costs-heading">
       <div class="container">
         <div class="accordion">
-          <button type="button" class="accordion__trigger" id="costs-toggle" aria-expanded="false" aria-controls="costs-panel">
+          <button type="button" class="accordion__trigger" id="costs-toggle" aria-expanded="true" tabindex="-1" aria-controls="costs-panel">
             <span class="accordion__heading" id="costs-heading">Costs (INR)</span>
-            <span class="accordion__icon" aria-hidden="true">+</span>
           </button>
-          <div class="accordion__panel" id="costs-panel" hidden>
+          <div class="accordion__panel" id="costs-panel">
             <div class="costs-stack" id="costs-stack"></div>
           </div>
         </div>
@@ -190,21 +187,6 @@
         <button type="button" class="btn-secondary btn-sm" id="step-prev">← Previous</button>
         <span class="section-caption" id="step-popup-counter"></span>
         <button type="button" class="btn-primary btn-sm" id="step-next">Next →</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- PRODUCT & PACKAGING POPUP GALLERY -->
-  <div class="popup" id="gallery-popup" role="dialog" aria-modal="true" aria-labelledby="gallery-popup-title" hidden>
-    <div class="popup__backdrop" data-close-popup="gallery-popup"></div>
-    <div class="popup__dialog">
-      <div class="popup__head">
-        <h2 class="popup__title" id="gallery-popup-title">Product &amp; packaging</h2>
-        <button type="button" class="popup__close" data-close-popup="gallery-popup" aria-label="Close product gallery">×</button>
-      </div>
-      <div class="popup__body">
-        <div class="gallery-tabs" id="gallery-tabs" role="tablist" aria-label="Gallery categories"></div>
-        <div class="gallery-grid" id="gallery-grid" role="tabpanel"></div>
       </div>
     </div>
   </div>
